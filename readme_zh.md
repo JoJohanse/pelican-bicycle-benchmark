@@ -11,7 +11,7 @@ SVG生成基准测试
 
 ## 结果总览
 
-共 9 家厂商、25 个模型。厂商按其最早模型的发布时间排列，同一厂商内的模型按发布时间先后排序。
+共 9 家厂商、26 个模型。厂商按其最早模型的发布时间排列，同一厂商内的模型按发布时间先后排序。
 
 | 厂商 | 模型 | 发布时间 | 思考强度 | 输出文件 |
 |---|---|---|---|---|
@@ -27,6 +27,7 @@ SVG生成基准测试
 | DeepSeek | DeepSeek V4 Flash | 2026-07-31 | max | `DeepSeek/deepseek-v4-flash/v4-flash.png` |
 | DeepSeek | DeepSeek V4 Pro | 2026-08-13 | max | `DeepSeek/deepseek-v4-pro/v4-pro.png` |
 | DeepSeek | DeepSeek V4.1 | — | max | `DeepSeek/deepseek-v4.1/v4.1.png` |
+| DeepSeek | DeepSeek V4.1 Flash | — | — | `DeepSeek/deepseek-v4.1/v4.1-flash-1214/v4.1-flash-1214.png` |
 | 小米 | MiMo v2.5 Pro | 2026-04-27 | max | `xiaomi/mimo-v2.5-pro/mimo-v2.5-pro.png` |
 | 小米 | MiMo v2.6 Pro | 2026-09-22 | max | `xiaomi/mimo-v2.6/pro/mimo-v2.6-pro.png` |
 | 小米 | MiMo v2.6 Flash | 2026-09-22 | max | `xiaomi/mimo-v2.6/flash/mimo-v2.6-flash.png` |
@@ -72,9 +73,9 @@ SVG生成基准测试
 
 ### DeepSeek
 
-| | | |
-|---|---|---|
-| **DeepSeek V4 Flash**<br>2026-07-31<br><img src="DeepSeek/deepseek-v4-flash/v4-flash.png" width="300" height="250" alt="DeepSeek V4 Flash"> | **DeepSeek V4 Pro**<br>2026-08-13<br><img src="DeepSeek/deepseek-v4-pro/v4-pro.png" width="300" height="250" alt="DeepSeek V4 Pro"> | **DeepSeek V4.1**<br>—<br><img src="DeepSeek/deepseek-v4.1/v4.1.png" width="300" height="250" alt="DeepSeek V4.1"> |
+| | | | |
+|---|---|---|---|
+| **DeepSeek V4 Flash**<br>2026-07-31<br><img src="DeepSeek/deepseek-v4-flash/v4-flash.png" width="300" height="250" alt="DeepSeek V4 Flash"> | **DeepSeek V4 Pro**<br>2026-08-13<br><img src="DeepSeek/deepseek-v4-pro/v4-pro.png" width="300" height="250" alt="DeepSeek V4 Pro"> | **DeepSeek V4.1**<br>—<br><img src="DeepSeek/deepseek-v4.1/v4.1.png" width="300" height="250" alt="DeepSeek V4.1"> | **DeepSeek V4.1 Flash**<br>—<br><img src="DeepSeek/deepseek-v4.1/v4.1-flash-1214/v4.1-flash-1214.png" width="300" height="250" alt="DeepSeek V4.1 Flash"> |
 
 ### 小米 Mimo
 
